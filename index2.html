@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html與CSS練習</title>
+    <style>
+      .box01{
+              width: 200px;
+              height: 200px;
+              background-color: blue;
+              /* 背景色設定為藍色 */
+               /* background-image: linear-gradient(
+               45deg,
+               #ccc 25%,
+               #ddd 25%,
+               #ddd 50%,
+               #ccc 50%,
+               #ccc 75%,
+               #ddd 75%,
+                 #ddd
+
+              );  */
+         
+              margin-top: 50px;
+              margin-left: 50px;
+              margin-right: 50px;
+              margin-bottom: 50px;
+              min-width: 10cm;
+              padding-top: 10px;
+              padding-left: 10px;
+              padding-right: 10px;
+              /* 固定大小 */
+              box-sizing: border-box;
+              border-radius: 50px;
+              box-shadow: 6px 4px 5px 3px rosybrown;
+              color:wheat;
+              font-size: 60px;
+              font-weight: bolder;
+         .box01:hover{
+           background:linear-gradient(180deg,
+              rgb(25,154,255),
+              rgb(12,58,255));
+             /* scale放大、rotate旋轉、translateX左右移動、translateY上下移動 */
+          transform: scale(1.01) rotate(2deg);
+          transform:translateY(50px);
+          transition: transform 1s;
+        } 
+         
+
+      }
+      .box02{
+              width: 400px;
+              height: 200px;
+              background-color: blueviolet;
+              margin-top: 30px;
+              margin-left: 30px;
+              margin-right: 30px;
+              margin-bottom: 30px;
+              min-width: 15cm;
+              padding-top: 15px;
+              padding-left: 15px;
+              padding-right: 15px;
+              /* 固定大小 */
+              box-sizing: border-box;
+              /* 圓角 */
+              border-radius: 30px;
+              /* 框加陰影 */
+              box-shadow: 6px 4px 5px 3px orange;
+              /* 文字編輯 */
+              color:orange;
+              font-size: 60px;
+              font-weight: bolder;
+              line-height: 1.6;
+              letter-spacing: 4px;
+         
+
+      }
+      .box03{ 
+              width: 600px;
+              height: 200px;
+              /* background-color:red; */
+              background: linear-gradient(180deg,rgb(251,200,255),rgb(240,100,190));
+              margin-top: 50px;
+              margin-left: 50px;
+              margin-right: 50px;
+              margin-bottom: 50px;
+              margin-inline:20px ;
+              box-sizing: border-box;
+              border-radius: 10px;
+              /* 文字編輯 */
+              color:rgb(240,99,195);
+              font-size: 60px;
+              font-weight: bolder;
+              /* background: linear-gradient(
+                90deg,
+                #e0e0e0 25%
+                #f0f0f0 37%
+                #e0e0e0 63%
+              ); */
+              background-size: 400% 100%;
+              /* animation: loading 1.4s ease infinite; */
+
+      }
+
+      /* @keyframes :-moz-loading{
+       0%{
+           background-position:100% 0;
+
+       }
+       100% {
+       background-position:0 0;
+       }
+
+      } */
+
+
+
+      .box04{
+              width: 400px;
+              height: 200px;
+              /* 文字框 */
+              background-color: green;
+              margin-top: 60px;
+              margin-left: 60px;
+              margin-right: 60px;
+              margin-bottom: 60px;
+              box-sizing: border-box;
+              /* 外框陰影 */
+              border-radius: 30px;
+              box-shadow: 10px 8px 6px 4px greenyellow;
+              /* 文字編輯 */
+              color:greenyellow;
+              font-size: 60px;
+              font-weight: bolder;
+
+      }      
+      .box05{
+              width: 200px;
+              height: 200px;
+              background-color: yellowgreen;
+              background-image: linear-gradient(
+               90deg,
+               #ccc 0 25%,
+               #ddd 25% 50%,
+               
+
+              );
+              margin-top: 50px;
+              margin-left: 50px;
+              margin-right: 50px;
+              margin-bottom: 50px;
+      }        
+
+    
+    </style>
+
+</head>
+
+<body>
+    <div class="box01">
+     <p>姓名</p>     
+    </div>
+    <div class="box02">
+      <p>生日</p>
+    </div>
+    <div class="box03">
+      <p>女性健康專欄</p>
+    </div>
+    <div class="box04">
+        <p>生活紓壓園藝</p>
+    </div>
+    <div class="box05">
+        <p>休閒活動</p>
+    </div>
+</body>
+</html>
